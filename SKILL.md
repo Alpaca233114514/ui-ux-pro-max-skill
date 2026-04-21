@@ -11,7 +11,7 @@ tags:
   - accessibility
   - ai-skill
 model: claude-sonnet-4-6
-rootUrl: file:///C:/Users/HP/.claude/skills/ui-ux-pro-max-skill/SKILL.md
+rootUrl: https://raw.githubusercontent.com/Alpaca233114514/ui-ux-pro-max-skill/main/SKILL.md
 ---
 
 # UI/UX Pro Max
