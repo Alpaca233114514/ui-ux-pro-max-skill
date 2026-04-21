@@ -1,0 +1,40 @@
+{
+  "model": "claude-sonnet-4-6",
+  "examples": [
+    {
+      "prompt": "帮我设计一个SaaS产品的登录页面，使用玻璃拟态风格，推荐配色方案和字体组合",
+      "aiResponses": [
+        {
+          "type": "thinking",
+          "content": "用户需要设计一个SaaS登录页面，指定了玻璃拟态风格。我应该先搜索相关的UI风格、配色方案和字体配对，然后给出完整的设计建议。"
+        },
+        {
+          "type": "toolcall",
+          "toolName": "Bash",
+          "toolInput": {
+            "command": "python3 src/ui-ux-pro-max/scripts/search.py \"glassmorphism SaaS login\" --domain style -n 3"
+          }
+        },
+        {
+          "type": "toolcall",
+          "toolName": "Bash",
+          "toolInput": {
+            "command": "python3 src/ui-ux-pro-max/scripts/search.py \"SaaS\" --domain color -n 3"
+          }
+        },
+        {
+          "type": "toolcall",
+          "toolName": "Bash",
+          "toolInput": {
+            "command": "python3 src/ui-ux-pro-max/scripts/search.py \"modern SaaS\" --domain typography -n 2"
+          }
+        },
+        {
+          "type": "message",
+          "content": "基于搜索结果，我为你推荐以下SaaS登录页面设计方案：\n\n**风格：玻璃拟态 (Glassmorphism)**\n- 使用半透明背景 (backdrop-filter: blur)\n- 微妙的边框和高光\n- 层叠的卡片效果\n\n**配色方案**：\n- 主色：#6366F1 (靛蓝)\n- 背景：渐变 #0F172A → #1E293B\n- 强调：#818CF8\n\n**字体组合**：\n- 标题：Inter (sans-serif)\n- 正文：Inter\n\n**实现代码**：..."
+        }
+      ],
+      "model": "claude-sonnet-4-6"
+    }
+  ]
+}
